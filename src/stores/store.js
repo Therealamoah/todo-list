@@ -1,6 +1,6 @@
-import create from 'zustand';
+import { create } from 'zustand';
 
-export const useTaskStore = create((set) => ({
+const useTaskStore = create((set) => ({
   tasks: [],
   addTask: (task) => set((state) => ({ tasks: [...state.tasks, { ...task, id: Date.now(), completed: false }] })),
   toggleComplete: (id) => set((state) => ({
@@ -15,3 +15,5 @@ export const useTaskStore = create((set) => ({
   deleteTask: (id) => set((state) => ({ tasks: state.tasks.filter((t) => t.id !== id) })),
   bulkDelete: (ids) => set((state) => ({ tasks: state.tasks.filter((t) => !ids.includes(t.id)) })),
 }));
+
+export default useTaskStore;

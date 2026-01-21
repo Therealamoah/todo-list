@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { useTaskStore } from '../stores/store';
+import  useTaskStore  from '../stores/store';
 
 const TaskItem = ({ task, isSelected, onSelect }) => {
   const { toggleComplete, deleteTask } = useTaskStore();
