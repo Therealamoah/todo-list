@@ -132,7 +132,7 @@ const TaskList = () => {
               : 'text-gray-600 hover:text-gray-900'
           }`}
         >
-          Active ({activeTasks.length})
+          Pending ({activeTasks.length})
         </button>
         <button
           onClick={() => setFilter('completed')}
@@ -179,7 +179,7 @@ const TaskList = () => {
         <>
           {renderTasks(
             activeTasks,
-            'Active Tasks',
+            'Pending Tasks',
             <ListChecks className="w-7 h-7 text-blue-600" />
           )}
           {renderTasks(

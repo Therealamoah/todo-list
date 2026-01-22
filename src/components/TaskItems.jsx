@@ -13,11 +13,16 @@ const TaskItem = ({ task, isSelected, onSelect }) => {
         <p className="text-sm">Status: {task.completed ? 'Completed' : 'Pending'}</p>
       </div>
       <div className="flex space-x-2">
+        {/* Only show edit and delete for pending task  */}
+        {!task.completed && (
+          <>
         <Link to={`/edit/${task.id}`} className="text-blue-500 hover:underline">Edit</Link>
+        <button onClick={() => deleteTask(task.id)} className='text-red-500 hover:underline'>Delete</button>
+        </>  
+        )}
         <button onClick={() => toggleComplete(task.id)} className="text-green-500 hover:underline">
           {task.completed ? 'Mark Pending' : 'Mark Complete'}
         </button>
-        <button onClick={() => deleteTask(task.id)} className="text-red-500 hover:underline">Delete</button>
       </div>
     </div>
   );

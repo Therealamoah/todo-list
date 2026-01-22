@@ -14,7 +14,7 @@ const Welcome = () => {
             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight">
               Welcome to{' '}
               <span className="bg-linear-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                Task0 Master
+                Task0Master
               </span>
             </h1>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
